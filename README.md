@@ -33,3 +33,7 @@ https://x.com/karpathy/status/2018043254986703167?s=20
 - `hn-popular-blogs-2025.opml`：推荐信息源（放在仓库根目录后即可导入）
 
 提示：默认数据库为仓库根目录下的 `rss.db`；可通过 `--db` 指定路径。
+
+## 许可协议
+
+本项目使用 MIT License，详见 `LICENSE` 文件。
