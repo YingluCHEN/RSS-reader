@@ -1,0 +1,18 @@
+/* You can customize this styles file; default CSS is embedded fallback */
+:root { color-scheme: light dark; }
+body { margin: 0; font: 14px/1.5 -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial; }
+.topbar { position: sticky; top: 0; background: #1e1e1e; color: #fff; padding: 8px 12px; }
+.topbar a { color: #fff; margin-right: 12px; text-decoration: none; }
+.topbar .search { display: inline-block; margin-left: 12px; }
+.topbar input { padding: 4px 8px; }
+.container { padding: 16px; max-width: 860px; margin: 0 auto; }
+ul.items { list-style: none; padding: 0; }
+ul.items li { padding: 8px 0; border-bottom: 1px solid #3333; display: flex; justify-content: space-between; }
+.meta { color: #888; margin-left: 8px; }
+.dim { color: #777; }
+form.inline { display: inline; margin-left: 8px; }
+.add-form input { width: 60%; padding: 6px; }
+.add-form button, .actions button, .actions .button { padding: 6px 10px; margin-left: 6px; }
+article h1 { margin-bottom: 6px; }
+article .content { margin-top: 12px; }
+
